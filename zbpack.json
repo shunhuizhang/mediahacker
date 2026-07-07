@@ -1,0 +1,7 @@
+{
+    "python": {
+        "entry": "backend/main.py"
+    },
+    "build_command": "pip install -r backend/requirements.txt && npm install && npm run build",
+    "start_command": "python backend/main.py"
+}
